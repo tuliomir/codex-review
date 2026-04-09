@@ -1,0 +1,20 @@
+{
+  "name": "codex-review-server",
+  "version": "1.0.0",
+  "description": "MCP server that bridges Claude Code to OpenAI Codex CLI for code reviews",
+  "module": "src/index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "bun run src/index.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0"
+  }
+}
